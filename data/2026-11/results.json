@@ -9435,74 +9435,74 @@
       ]
     },
     {
-      "eur_per_1000_builds_max": 9.765028442844764,
-      "eur_per_1000_builds_median": 7.955410501209209,
-      "eur_per_1000_builds_min": 6.891864327993472,
+      "eur_per_1000_builds_max": 7.565969514418343,
+      "eur_per_1000_builds_median": 6.163872811956466,
+      "eur_per_1000_builds_min": 5.339834462163153,
       "failed_repetitions": 0,
       "max": 5.790031215060056,
       "median": 5.0159711535910985,
       "metric": "builds_per_hour",
       "min": 4.086430451544713,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "wall_seconds",
       "test": "kernel_compile",
-      "throughput_per_eur": 0.17219262456543422,
-      "throughput_per_eur_max": 0.19876523223687112,
-      "throughput_per_eur_min": 0.14028254210589472,
+      "throughput_per_eur": 0.22224063595884352,
+      "throughput_per_eur_max": 0.2565366067815709,
+      "throughput_per_eur_min": 0.18105584632453312,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
           "end_utc": "2026-10-28T20:49:52.435299+00:00",
-          "eur_per_1000_builds": 8.847898420314392,
+          "eur_per_1000_builds": 6.855374780174934,
           "n_repetitions": 2,
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 4.5100099134753835,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 0.15482354663492562
+          "throughput_per_eur": 0.1998232128256705
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
           "end_utc": "2026-10-29T05:39:19.326871+00:00",
-          "eur_per_1000_builds": 6.891864327993472,
+          "eur_per_1000_builds": 5.339834462163153,
           "n_repetitions": 2,
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 5.790031215060056,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 0.19876523223687112
+          "throughput_per_eur": 0.2565366067815709
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
           "end_utc": "2026-10-29T09:10:43.700421+00:00",
-          "eur_per_1000_builds": 7.4151183824833025,
+          "eur_per_1000_builds": 5.7452530687486485,
           "n_repetitions": 2,
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 5.381452800983782,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 0.18473919673820055
+          "throughput_per_eur": 0.2384338857325557
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
           "end_utc": "2026-10-29T14:17:40.757156+00:00",
-          "eur_per_1000_builds": 9.765028442844764,
+          "eur_per_1000_builds": 7.565969514418343,
           "n_repetitions": 2,
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 4.086430451544713,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 0.14028254210589472
+          "throughput_per_eur": 0.18105584632453312
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
           "end_utc": "2026-11-01T19:08:52.640499+00:00",
-          "eur_per_1000_builds": 7.955410501209209,
+          "eur_per_1000_builds": 6.163872811956466,
           "n_repetitions": 2,
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 5.0159711535910985,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 0.17219262456543422
+          "throughput_per_eur": 0.22224063595884352
         }
       ]
     },
@@ -9568,15 +9568,15 @@
       "metric": "dumb_mib_per_second",
       "min": 4077.381,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "dumb_mib_per_second",
       "test": "memory_bandwidth",
-      "throughput_per_eur": 308.903844833505,
-      "throughput_per_eur_max": 313.0388946103673,
-      "throughput_per_eur_min": 139.97188465499485,
+      "throughput_per_eur": 398.68715108551174,
+      "throughput_per_eur_max": 404.0240584847142,
+      "throughput_per_eur_min": 180.65489587948605,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9585,7 +9585,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 8267.505,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 283.8141091658084
+          "throughput_per_eur": 366.3050509525919
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9594,7 +9594,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 8998.369,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 308.903844833505
+          "throughput_per_eur": 398.68715108551174
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9603,7 +9603,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 9118.823,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 313.0388946103673
+          "throughput_per_eur": 404.0240584847142
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9612,7 +9612,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 4077.381,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 139.97188465499485
+          "throughput_per_eur": 180.65489587948605
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9621,7 +9621,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 9110.45,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 312.7514589769997
+          "throughput_per_eur": 403.65307930881704
         }
       ]
     },
@@ -9632,15 +9632,15 @@
       "metric": "mcblock_mib_per_second",
       "min": 5192.192,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "mcblock_mib_per_second",
       "test": "memory_bandwidth",
-      "throughput_per_eur": 187.12931685547548,
-      "throughput_per_eur_max": 188.84469618949538,
-      "throughput_per_eur_min": 178.2420871953313,
+      "throughput_per_eur": 241.5186973859105,
+      "throughput_per_eur_max": 243.73265396544085,
+      "throughput_per_eur_min": 230.04838280903854,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9649,7 +9649,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 5192.192,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 178.2420871953313
+          "throughput_per_eur": 230.04838280903854
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9658,7 +9658,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 5501.046,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 188.84469618949538
+          "throughput_per_eur": 243.73265396544085
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9667,7 +9667,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 5494.364,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 188.61531067627874
+          "throughput_per_eur": 243.43659725299068
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9676,7 +9676,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 5234.382,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 179.69042224510812
+          "throughput_per_eur": 231.91767833407175
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9685,7 +9685,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 5451.077,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 187.12931685547548
+          "throughput_per_eur": 241.5186973859105
         }
       ]
     },
@@ -9696,15 +9696,15 @@
       "metric": "memcpy_mib_per_second",
       "min": 4096.931,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "memcpy_mib_per_second",
       "test": "memory_bandwidth",
-      "throughput_per_eur": 159.325266048747,
-      "throughput_per_eur_max": 168.0361826295915,
-      "throughput_per_eur_min": 140.64301407483694,
+      "throughput_per_eur": 205.63336287106782,
+      "throughput_per_eur_max": 216.87611874169252,
+      "throughput_per_eur_min": 181.5210899424014,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9713,7 +9713,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 4488.866,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 154.09769996567113
+          "throughput_per_eur": 198.88639787328313
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9722,7 +9722,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 4641.145,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 159.325266048747
+          "throughput_per_eur": 205.63336287106782
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9731,7 +9731,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 4665.539,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 160.16268451767937
+          "throughput_per_eur": 206.71417811253875
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9740,7 +9740,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 4096.931,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 140.64301407483694
+          "throughput_per_eur": 181.5210899424014
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9749,7 +9749,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 4894.894,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 168.0361826295915
+          "throughput_per_eur": 216.87611874169252
         }
       ]
     },
@@ -9815,15 +9815,15 @@
       "metric": "tps",
       "min": 42006.755832,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "tps",
       "test": "pgbench",
-      "throughput_per_eur": 1637.1276578098182,
-      "throughput_per_eur_max": 1691.0382725025747,
-      "throughput_per_eur_min": 1442.0444844490219,
+      "throughput_per_eur": 2112.9609513513515,
+      "throughput_per_eur_max": 2182.540756668144,
+      "throughput_per_eur_min": 1861.1765986708022,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9832,7 +9832,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 42006.755832,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 1442.0444844490219
+          "throughput_per_eur": 1861.1765986708022
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9841,7 +9841,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 47907.652891,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 1644.615615894267
+          "throughput_per_eur": 2122.6252942401416
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9850,7 +9850,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 47689.528672,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 1637.1276578098182
+          "throughput_per_eur": 2112.9609513513515
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9859,7 +9859,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 46251.260571,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 1587.7535383110196
+          "throughput_per_eur": 2049.2361794860435
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9868,7 +9868,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 49259.944878,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 1691.0382725025747
+          "throughput_per_eur": 2182.540756668144
         }
       ]
     },
@@ -9879,7 +9879,7 @@
       "metric": "mips",
       "min": 6518.0,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
@@ -9952,9 +9952,9 @@
         }
       ],
       "test": "seven_zip_multi",
-      "throughput_per_eur": 347.20219704771716,
-      "throughput_per_eur_max": 392.55063508410575,
-      "throughput_per_eur_min": 223.75557844146928,
+      "throughput_per_eur": 448.11696942844486,
+      "throughput_per_eur_max": 506.6459902525476,
+      "throughput_per_eur_min": 288.79042977403634,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9968,7 +9968,7 @@
           "start_utc": "2026-10-28T19:39:32Z",
           "status": "complete",
           "sustained_tail_median": 8289.0,
-          "throughput_per_eur": 292.7566083075867
+          "throughput_per_eur": 377.84669915817454
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9982,7 +9982,7 @@
           "start_utc": "2026-10-29T04:36:47Z",
           "status": "complete",
           "sustained_tail_median": 11449.0,
-          "throughput_per_eur": 392.55063508410575
+          "throughput_per_eur": 506.6459902525476
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -9996,7 +9996,7 @@
           "start_utc": "2026-10-29T08:05:16Z",
           "status": "complete",
           "sustained_tail_median": 9850.0,
-          "throughput_per_eur": 368.2801235839341
+          "throughput_per_eur": 475.32122286220647
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10010,7 +10010,7 @@
           "start_utc": "2026-10-29T13:02:25Z",
           "status": "complete",
           "sustained_tail_median": 6700.5,
-          "throughput_per_eur": 223.75557844146928
+          "throughput_per_eur": 288.79042977403634
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10024,7 +10024,7 @@
           "start_utc": "2026-11-01T18:01:55Z",
           "status": "complete",
           "sustained_tail_median": 9506.0,
-          "throughput_per_eur": 347.20219704771716
+          "throughput_per_eur": 448.11696942844486
         }
       ]
     },
@@ -10035,15 +10035,15 @@
       "metric": "mips",
       "min": 1924.0,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "mips",
       "test": "seven_zip_single",
-      "throughput_per_eur": 73.84140061791967,
-      "throughput_per_eur_max": 94.64469618949536,
-      "throughput_per_eur_min": 66.04874699622383,
+      "throughput_per_eur": 95.30350022153301,
+      "throughput_per_eur_max": 122.15330084182543,
+      "throughput_per_eur_min": 85.24590163934427,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10052,7 +10052,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 2151.0,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 73.84140061791967
+          "throughput_per_eur": 95.30350022153301
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10061,7 +10061,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 2757.0,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 94.64469618949536
+          "throughput_per_eur": 122.15330084182543
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10070,7 +10070,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 2004.0,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 68.79505664263645
+          "throughput_per_eur": 88.79042977403633
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10079,7 +10079,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 1924.0,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 66.04874699622383
+          "throughput_per_eur": 85.24590163934427
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10088,7 +10088,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 2489.0,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 85.44455887401305
+          "throughput_per_eur": 110.279131590607
         }
       ]
     },
@@ -10099,15 +10099,15 @@
       "metric": "events_per_second",
       "min": 2337.69,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "events_per_second",
       "test": "sysbench_multi",
-      "throughput_per_eur": 97.93031239272229,
-      "throughput_per_eur_max": 102.53621695846208,
-      "throughput_per_eur_min": 80.25025746652936,
+      "throughput_per_eur": 126.39388568896766,
+      "throughput_per_eur_max": 132.3385024368631,
+      "throughput_per_eur_min": 103.57509968985379,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10116,7 +10116,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 2543.23,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 87.30621352557502
+          "throughput_per_eur": 112.68187859991139
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10125,7 +10125,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 2986.88,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 102.53621695846208
+          "throughput_per_eur": 132.3385024368631
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10134,7 +10134,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 2852.71,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 97.93031239272229
+          "throughput_per_eur": 126.39388568896766
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10143,7 +10143,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 2337.69,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 80.25025746652936
+          "throughput_per_eur": 103.57509968985379
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10152,7 +10152,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 2879.94,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 98.86508753861999
+          "throughput_per_eur": 127.60035445281348
         }
       ]
     },
@@ -10163,15 +10163,15 @@
       "metric": "events_per_second",
       "min": 642.32,
       "n_vms": 5,
-      "net_eur_per_month": 29.13,
+      "net_eur_per_month": 22.57,
       "plan": "d2-8",
       "provider": "ovhcloud",
       "quick": false,
       "source_metric": "events_per_second",
       "test": "sysbench_single",
-      "throughput_per_eur": 25.649502231376587,
-      "throughput_per_eur_max": 27.04771713010642,
-      "throughput_per_eur_min": 22.050120151047032,
+      "throughput_per_eur": 33.104563579973416,
+      "throughput_per_eur_max": 34.909171466548514,
+      "throughput_per_eur_min": 28.459016393442624,
       "vm_scores": [
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10180,7 +10180,7 @@
           "run_id": "20261028T193932Z-f65c9337-f2de-4f3e-a3a8-21ef5954121f",
           "score": 661.62,
           "start_utc": "2026-10-28T19:39:32Z",
-          "throughput_per_eur": 22.71266735324408
+          "throughput_per_eur": 29.314133805937086
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10189,7 +10189,7 @@
           "run_id": "20261029T043647Z-ea8e0ecf-64c6-4e49-a015-35178659d6ea",
           "score": 787.9,
           "start_utc": "2026-10-29T04:36:47Z",
-          "throughput_per_eur": 27.04771713010642
+          "throughput_per_eur": 34.909171466548514
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10198,7 +10198,7 @@
           "run_id": "20261029T080516Z-d6923b90-1571-45d9-9567-dc34e83feae2",
           "score": 755.28,
           "start_utc": "2026-10-29T08:05:16Z",
-          "throughput_per_eur": 25.92790937178167
+          "throughput_per_eur": 33.46389011962782
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10207,7 +10207,7 @@
           "run_id": "20261029T130225Z-b1aa9bbf-1e87-472d-a3e1-2e7249f282e4",
           "score": 642.32,
           "start_utc": "2026-10-29T13:02:25Z",
-          "throughput_per_eur": 22.050120151047032
+          "throughput_per_eur": 28.459016393442624
         },
         {
           "cpu_model": "Intel Core Processor (Haswell, no TSX)",
@@ -10216,7 +10216,7 @@
           "run_id": "20261101T180155Z-ab40f458-ecb3-4302-a3ca-394618a1ba10",
           "score": 747.17,
           "start_utc": "2026-11-01T18:01:55Z",
-          "throughput_per_eur": 25.649502231376587
+          "throughput_per_eur": 33.104563579973416
         }
       ]
     },

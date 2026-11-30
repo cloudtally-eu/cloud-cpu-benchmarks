@@ -4,7 +4,7 @@ This repository contains the tools and results for CloudTally's comparison of He
 
 ## Reproduce the tables locally
 
-The [November 2026 results](data/2026-11/results.csv) give one row per plan and metric. The [JSON results](data/2026-11/results.json) also include the scores for individual servers. The [price inputs](data/2026-11/prices.json) record the pricing assumptions and sources. The OVHcloud inputs are marked as unverified.
+The [November 2026 results](data/2026-11/results.csv) give one row per plan and metric. The [JSON results](data/2026-11/results.json) also include the scores for individual servers. The [price inputs](data/2026-11/prices.json) record the pricing assumptions and sources.
 
 Use Python 3.10 or newer. The aggregator uses only the standard library. From the [November 2026 release](https://github.com/cloudtally-eu/cloud-cpu-benchmarks/releases/tag/2026-11), download `raw-results-2026-11.tar.gz` and `SHA256SUMS` into the repository checkout. Check the archive before you extract it. On macOS, use `shasum -a 256 -c SHA256SUMS` instead of `sha256sum`. You can recalculate the tables without a cloud account.
 
@@ -20,7 +20,7 @@ The archive contains each completed server run's metadata, per-repetition measur
 
 The aggregator takes the median of the repetitions on each server, then reports the median, lowest and highest results across the five servers on each plan. The main 7-Zip score uses the first three all-vCPU repetitions. The output reports sustained performance separately.
 
-For build cost, the aggregator converts each build time to builds per hour before taking the medians and assumes 730 hours of continuous building per month. For the throughput tests, it divides the median throughput by the monthly price before VAT. The AWS t3 price used in the tables includes the CPU credit charge at sustained full load. The price file also records its base monthly price.
+For build cost, the aggregator converts each build time to builds per hour before taking the medians and assumes 730 hours of continuous building per month. For the throughput tests, it divides the median throughput by the monthly price before VAT. The AWS t3 price used in the tables includes the CPU credit charge at sustained full load. The price file also records its base monthly price. OVHcloud d2-8 is priced with monthly billing. OVHcloud doesn't offer monthly billing for c3-8 and b3-16, so they are priced by the hour.
 
 ## Run the benchmark on a server
 

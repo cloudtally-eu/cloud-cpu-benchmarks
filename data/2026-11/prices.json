@@ -114,17 +114,16 @@
   {
     "provider": "ovhcloud",
     "plan": "d2-8",
-    "server_net_eur": 27.16,
+    "server_net_eur": 20.6,
     "volume_net_eur": 0.0,
     "ipv4_net_eur": 1.97,
-    "net_eur": 29.13,
-    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "net_eur": 22.57,
+    "basis": "DE1 monthly billing price before VAT (50 GB local NVMe disk included) + public IPv4 at the hourly list price x 730 h",
     "sources": [
-      "https://www.ovhcloud.com/fr/public-cloud/prices/",
-      "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
+      "https://eu.api.ovh.com/1.0/order/catalog/public/cloud?ovhSubsidiary=DE",
+      "https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/changing-hourly-monthly-billing"
     ],
-    "checkedOn": "2026-10-28",
-    "verified": false
+    "checkedOn": "2026-11-30"
   },
   {
     "provider": "ovhcloud",
@@ -133,13 +132,13 @@
     "volume_net_eur": 10.64,
     "ipv4_net_eur": 1.97,
     "net_eur": 79.26,
-    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "basis": "DE1 hourly list price before VAT x 730 h: compute + 100 GB local NVMe disk + public IPv4. 3rd-generation instances have no monthly billing",
     "sources": [
-      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://eu.api.ovh.com/1.0/order/catalog/public/cloud?ovhSubsidiary=DE",
+      "https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/changing-hourly-monthly-billing",
       "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
     ],
-    "checkedOn": "2026-10-28",
-    "verified": false
+    "checkedOn": "2026-11-30"
   },
   {
     "provider": "ovhcloud",
@@ -148,13 +147,13 @@
     "volume_net_eur": 10.64,
     "ipv4_net_eur": 1.97,
     "net_eur": 87.29,
-    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "basis": "DE1 hourly list price before VAT x 730 h: compute + 100 GB local NVMe disk + public IPv4. 3rd-generation instances have no monthly billing",
     "sources": [
-      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://eu.api.ovh.com/1.0/order/catalog/public/cloud?ovhSubsidiary=DE",
+      "https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/changing-hourly-monthly-billing",
       "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
     ],
-    "checkedOn": "2026-10-28",
-    "verified": false
+    "checkedOn": "2026-11-30"
   },
   {
     "provider": "digitalocean",
