@@ -1,0 +1,1 @@
+{"run_id":"fixture-b","provider":"fixture-cloud","plan":"small","region":"test","start_utc":"2026-01-01T01:00:00Z","end_utc":"2026-01-01T01:10:00Z","quick":false,"nproc":4,"mem_total_kib":8192,"cpu_model":"Fixture CPU B","contention":{"mean_steal":3.0,"p95_steal":5.0,"mean_idle":88.0}}

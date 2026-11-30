@@ -1,0 +1,279 @@
+[
+  {
+    "provider": "hetzner",
+    "plan": "cx33",
+    "net_eur": 8.99,
+    "server_net_eur": 8.49,
+    "ipv4_net_eur": 0.5,
+    "basis": "EU list price before VAT (prices effective 2026-06-15 for new servers) + primary IPv4",
+    "sources": [
+      "https://www.hetzner.com/cloud/cost-optimized/",
+      "https://docs.hetzner.com/general/infrastructure-and-availability/ipv4-pricing/"
+    ],
+    "checkedOn": "2026-10-24"
+  },
+  {
+    "provider": "hetzner",
+    "plan": "cax21",
+    "net_eur": 10.99,
+    "server_net_eur": 10.49,
+    "ipv4_net_eur": 0.5,
+    "basis": "EU list price before VAT (prices effective 2026-06-15 for new servers) + primary IPv4",
+    "sources": [
+      "https://www.hetzner.com/cloud/",
+      "https://docs.hetzner.com/general/infrastructure-and-availability/ipv4-pricing/"
+    ],
+    "checkedOn": "2026-10-24"
+  },
+  {
+    "provider": "hetzner",
+    "plan": "cpx32",
+    "net_eur": 35.99,
+    "server_net_eur": 35.49,
+    "ipv4_net_eur": 0.5,
+    "basis": "EU list price before VAT (prices effective 2026-06-15 for new servers) + primary IPv4",
+    "sources": [
+      "https://www.hetzner.com/cloud/regular-performance/",
+      "https://docs.hetzner.com/general/infrastructure-and-availability/ipv4-pricing/"
+    ],
+    "checkedOn": "2026-10-24"
+  },
+  {
+    "provider": "hetzner",
+    "plan": "ccx23",
+    "net_eur": 86.49,
+    "server_net_eur": 85.99,
+    "ipv4_net_eur": 0.5,
+    "basis": "EU list price before VAT (prices effective 2026-06-15 for new servers) + primary IPv4",
+    "sources": [
+      "https://www.hetzner.com/cloud/general-purpose/",
+      "https://docs.hetzner.com/general/infrastructure-and-availability/ipv4-pricing/"
+    ],
+    "checkedOn": "2026-10-24"
+  },
+  {
+    "provider": "scaleway",
+    "plan": "basic2-a4c-8g",
+    "net_eur": 43.29,
+    "server_net_eur": 37.74,
+    "ipv4_net_eur": 3.65,
+    "volume_net_eur": 1.9,
+    "basis": "PAR-1 hourly list price before VAT x 730 h + flexible IPv4 + 20 GB Block Storage 5K root volume",
+    "sources": [
+      "https://www.scaleway.com/en/pricing/virtual-instances/",
+      "https://www.scaleway.com/en/pricing/storage/",
+      "https://www.scaleway.com/en/pricing/network/"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "scaleway",
+    "plan": "compute3-x4c-8g",
+    "net_eur": 90.96,
+    "server_net_eur": 85.41,
+    "ipv4_net_eur": 3.65,
+    "volume_net_eur": 1.9,
+    "basis": "PAR-1 hourly list price before VAT x 730 h + flexible IPv4 + 20 GB Block Storage 5K root volume",
+    "sources": [
+      "https://www.scaleway.com/en/pricing/virtual-instances/",
+      "https://www.scaleway.com/en/pricing/storage/",
+      "https://www.scaleway.com/en/pricing/network/"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "scaleway",
+    "plan": "basic3-x4c-8g",
+    "net_eur": 63.22,
+    "server_net_eur": 57.67,
+    "ipv4_net_eur": 3.65,
+    "volume_net_eur": 1.9,
+    "basis": "PAR-1 hourly list price before VAT x 730 h + flexible IPv4 + 20 GB Block Storage 5K root volume",
+    "sources": [
+      "https://www.scaleway.com/en/pricing/virtual-instances/",
+      "https://www.scaleway.com/en/pricing/storage/",
+      "https://www.scaleway.com/en/pricing/network/"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "scaleway",
+    "plan": "dev1-l",
+    "net_eur": 36.82,
+    "server_net_eur": 31.27,
+    "ipv4_net_eur": 3.65,
+    "volume_net_eur": 1.9,
+    "basis": "PAR-1 hourly list price before VAT x 730 h + flexible IPv4 + 20 GB Block Storage 5K root volume",
+    "sources": [
+      "https://www.scaleway.com/en/pricing/virtual-instances/",
+      "https://www.scaleway.com/en/pricing/storage/",
+      "https://www.scaleway.com/en/pricing/network/"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "ovhcloud",
+    "plan": "d2-8",
+    "server_net_eur": 27.16,
+    "volume_net_eur": 0.0,
+    "ipv4_net_eur": 1.97,
+    "net_eur": 29.13,
+    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "sources": [
+      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
+    ],
+    "checkedOn": "2026-10-28",
+    "verified": false
+  },
+  {
+    "provider": "ovhcloud",
+    "plan": "c3-8",
+    "server_net_eur": 66.65,
+    "volume_net_eur": 10.64,
+    "ipv4_net_eur": 1.97,
+    "net_eur": 79.26,
+    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "sources": [
+      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
+    ],
+    "checkedOn": "2026-10-28",
+    "verified": false
+  },
+  {
+    "provider": "ovhcloud",
+    "plan": "b3-16",
+    "server_net_eur": 74.68,
+    "volume_net_eur": 10.64,
+    "ipv4_net_eur": 1.97,
+    "net_eur": 87.29,
+    "basis": "DE1 hourly list price before VAT x 730 h: compute + local NVMe disk (billed separately except d2) + public IPv4",
+    "sources": [
+      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://blog.ovhcloud.com/en/posts/public-cloud-pricing-update-october-2026/"
+    ],
+    "checkedOn": "2026-10-28",
+    "verified": false
+  },
+  {
+    "provider": "digitalocean",
+    "plan": "s-4vcpu-8gb",
+    "net_usd": 48.0,
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "net_eur": 43.43,
+    "basis": "Monthly cap in USD before tax (boot SSD and public IPv4 included), converted at the ECB reference rate",
+    "sources": [
+      "https://www.digitalocean.com/pricing/droplets",
+      "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "digitalocean",
+    "plan": "s-4vcpu-8gb-intel",
+    "net_usd": 56.0,
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "net_eur": 50.67,
+    "basis": "Monthly cap in USD before tax (boot SSD and public IPv4 included), converted at the ECB reference rate",
+    "sources": [
+      "https://www.digitalocean.com/pricing/droplets",
+      "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    ],
+    "checkedOn": "2026-10-28"
+  },
+  {
+    "provider": "aws",
+    "plan": "t3.xlarge",
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "server_usd_per_hour": 0.192,
+    "compute_sp_1y_noupfront_usd_per_hour": 0.1592,
+    "ec2_instance_sp_1y_noupfront_usd_per_hour": 0.121,
+    "volume_net_usd": 1.904,
+    "ipv4_net_usd": 3.65,
+    "net_usd": 145.71,
+    "net_eur": 211.11,
+    "net_eur_compute_sp_1y": 110.18,
+    "net_eur_ec2_instance_sp_1y": 84.95,
+    "basis": "eu-central-1 Linux On-Demand hourly rate x 730 h + 20 GB gp3 root volume + public IPv4, USD before tax, converted at the ECB reference rate",
+    "sources": [
+      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/eu-central-1/index.csv (version 20261114012926)",
+      "Savings Plans price file version 20261113203438",
+      "AmazonVPC offer version 20261105181945"
+    ],
+    "checkedOn": "2026-11-15",
+    "surplus_usd_per_vcpu_hour": 0.05,
+    "net_eur_full_load_unlimited": 211.11,
+    "net_eur_full_load_unlimited_compute_sp_1y": 189.44,
+    "net_eur_base": 131.84
+  },
+  {
+    "provider": "aws",
+    "plan": "c8i.xlarge",
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "server_usd_per_hour": 0.21388,
+    "compute_sp_1y_noupfront_usd_per_hour": 0.16278,
+    "ec2_instance_sp_1y_noupfront_usd_per_hour": 0.141,
+    "volume_net_usd": 1.904,
+    "ipv4_net_usd": 3.65,
+    "net_usd": 161.69,
+    "net_eur": 146.3,
+    "net_eur_compute_sp_1y": 112.54,
+    "net_eur_ec2_instance_sp_1y": 98.16,
+    "basis": "eu-central-1 Linux On-Demand hourly rate x 730 h + 20 GB gp3 root volume + public IPv4, USD before tax, converted at the ECB reference rate",
+    "sources": [
+      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/eu-central-1/index.csv (version 20261114012926)",
+      "Savings Plans price file version 20261113203438",
+      "AmazonVPC offer version 20261105181945"
+    ],
+    "checkedOn": "2026-11-15"
+  },
+  {
+    "provider": "aws",
+    "plan": "c8a.xlarge",
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "server_usd_per_hour": 0.24598,
+    "compute_sp_1y_noupfront_usd_per_hour": 0.18721,
+    "ec2_instance_sp_1y_noupfront_usd_per_hour": 0.16216,
+    "volume_net_usd": 1.904,
+    "ipv4_net_usd": 3.65,
+    "net_usd": 185.12,
+    "net_eur": 167.5,
+    "net_eur_compute_sp_1y": 128.68,
+    "net_eur_ec2_instance_sp_1y": 112.13,
+    "basis": "eu-central-1 Linux On-Demand hourly rate x 730 h + 20 GB gp3 root volume + public IPv4, USD before tax, converted at the ECB reference rate",
+    "sources": [
+      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/eu-central-1/index.csv (version 20261114012926)",
+      "Savings Plans price file version 20261113203438",
+      "AmazonVPC offer version 20261105181945"
+    ],
+    "checkedOn": "2026-11-15"
+  },
+  {
+    "provider": "aws",
+    "plan": "c8g.xlarge",
+    "usd_per_eur": 1.1052,
+    "rate_date": "2026-11-13",
+    "server_usd_per_hour": 0.1814,
+    "compute_sp_1y_noupfront_usd_per_hour": 0.13806,
+    "ec2_instance_sp_1y_noupfront_usd_per_hour": 0.11958,
+    "volume_net_usd": 1.904,
+    "ipv4_net_usd": 3.65,
+    "net_usd": 137.98,
+    "net_eur": 124.84,
+    "net_eur_compute_sp_1y": 96.22,
+    "net_eur_ec2_instance_sp_1y": 84.01,
+    "basis": "eu-central-1 Linux On-Demand hourly rate x 730 h + 20 GB gp3 root volume + public IPv4, USD before tax, converted at the ECB reference rate",
+    "sources": [
+      "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/eu-central-1/index.csv (version 20261114012926)",
+      "Savings Plans price file version 20261113203438",
+      "AmazonVPC offer version 20261105181945"
+    ],
+    "checkedOn": "2026-11-15"
+  }
+]

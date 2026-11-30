@@ -1,0 +1,1 @@
+{"lscpu":[{"field":"Architecture:","data":"aarch64"},{"field":"Vendor ID:","data":"ARM","children":[{"field":"Model name:","data":"Neoverse-N1"},{"field":"BIOS Model name:","data":"ARM Neoverse"}]}]}
